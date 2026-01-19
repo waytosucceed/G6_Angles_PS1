@@ -1,0 +1,250 @@
+{
+  "heading": "G6_Adjacent, Complementary And Supplementary Angles",
+  "topics": [
+    {
+      "heading": "Adjacent, Complementary And Supplementary Angles",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      " Name the angle that is adjacent to ∠ BOC in this diagram."
+    ],
+    "options": [
+      { "text": "A) ∠ AOC" },
+      { "text": "B) ∠ AOB" },
+      { "text": "C) ∠ COD" },
+      { "text": "Both B and C" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      " If two angles are supplementary and one angle is 85°, what is the measure of the other angle?"
+    ],
+    "options": [
+      { "text": "85°" },
+      { "text": "95°" },
+      { "text": "90°" },
+      { "text": "100°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      " Name the angle that is complementary to ∠ DOE in this diagram."
+    ],
+    "options": [
+      { "text": "∠ BOC" },
+      { "text": "∠ BOD" },
+      { "text": "∠ COD" },
+      { "text": "∠ DOE" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      " Name the angle that is supplementary to ∠ AOD in this diagram."
+    ],
+    "options": [
+      { "text": "∠ BOC" },
+      { "text": "∠ BOD" },
+      { "text": "∠ COE" },
+      { "text": "∠ DOE" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      " Two angles are complementary. If one angle is 45°, what is the measure of the other angle?"
+    ],
+    "options": [
+      { "text": "115°" },
+      { "text": "45°" },
+      { "text": "35°" },
+      { "text": "90°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      " Which of the following pairs of angles can be supplementary?"
+    ],
+    "options": [
+      { "text": "30° and 160°" },
+      { "text": "115° and 95°" },
+      { "text": "90° and 70°" },
+      { "text": "70° and 110°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      " If ∠1 = 42°, find the measure of ∠2."
+    ],
+    "options": [
+      { "text": "90°" },
+      { "text": "48°" },
+      { "text": "50°" },
+      { "text": "80°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      " An angle is 19°. What is its complement?"
+    ],
+    "options": [
+      { "text": "43°" },
+      { "text": "33°" },
+      { "text": "90°" },
+      { "text": "71°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      " If ∠2 = 53°, find the measure of ∠1."
+    ],
+    "options": [
+      { "text": "127°" },
+      { "text": "125°" },
+      { "text": "150°" },
+      { "text": "120°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      " What is the supplement of a 10° angle?"
+    ],
+    "options": [
+      { "text": "90°" },
+      { "text": "180°" },
+      { "text": "170°" },
+      { "text": "110°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      " What is the complement of a 10° angle?"
+    ],
+    "options": [
+      { "text": "90°" },
+      { "text": "80°" },
+      { "text": "170°" },
+      { "text": "110°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      " Four angles meet at a point. Three of the angles measure 80°, 120°, and 65°. What is the measure of the fourth angle?"
+    ],
+    "options": [
+      { "text": "95°" },
+      { "text": "85°" },
+      { "text": "75°" },
+      { "text": "115°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      " If five equal angles are formed around a point, what is the measure of each angle?"
+    ],
+    "options": [
+      { "text": "60°" },
+      { "text": "72°" },
+      { "text": "90°" },
+      { "text": "120°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      " One complete revolution (that is one complete angle) is made up of ______ right angles."
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "6" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      " A farmer planted trees that should grow upright (90° to the ground), but wind caused them to lean 10° to the one side.<br> What obtuse angle do these trees now make with the ground?<br>Answer:  ______°"
+    ],
+    "input": [""],
+    "answer": ["100"],
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      " A farmer planted trees that should grow upright (90° to the ground), but wind caused them to lean 10° to the one side.<br> What acute angle do these trees now make with the ground?<br>Answer:  ______°"
+    ],
+    "input": [""],
+    "answer": ["80"],
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      " If a round table is divided into equal sections of 45°, how many sections are there?<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      " If a round table has markings placed 40° apart, how many markings are there?<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      " If the angle between two consecutive blades of a fan is 72°, how many blades does the fan have?<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      " If a circular sign has divisions placed 20° apart, how many divisions are there?<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["18"]
+  }
+]
+
+
+
+    }
+  ]
+}
